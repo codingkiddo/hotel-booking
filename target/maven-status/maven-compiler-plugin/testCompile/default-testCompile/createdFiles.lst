@@ -1,0 +1,3 @@
+com/example/hotelbooking/repository/BookingRepositoryTest.class
+com/example/hotelbooking/api/BookingControllerIT.class
+com/example/hotelbooking/service/BookingServiceTest.class
